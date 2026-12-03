@@ -1,0 +1,61 @@
+claim_id,patient_id,payer,cpt,units,billed,paid,expected_allowed,contractual_adj,patient_resp,balance,remit_count,status,carcs,reason
+CLM0001,PT125,UHC,99213,1,856.21,0.0,0.0,0.0,0.0,856.21,0,NO_REMITTANCE,,Claim not found in any remittance; still open AR.
+CLM0002,PT137,MEDICARE,99213,1,139.07,77.21,86.22,52.85,9.01,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0003,PT127,BCBS,99213,1,136.2,106.24,106.24,29.96,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0004,PT136,MEDICARE,71046,1,856.08,0.0,0.0,0.0,0.0,856.08,0,NO_REMITTANCE,,Claim not found in any remittance; still open AR.
+CLM0005,PT154,BCBS,99203,1,99.13,71.36,77.32,21.81,5.96,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0006,PT136,BCBS,85025,1,146.57,112.62,114.32,32.25,1.7,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0007,PT134,BCBS,71046,1,476.99,372.05,372.05,104.94,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0008,PT150,UHC,99203,1,311.8,233.85,233.85,77.95,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0009,PT121,MEDICARE,99232,1,475.9,295.06,295.06,180.84,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0010,PT109,BCBS,99232,1,696.0,542.88,542.88,153.12,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0011,PT152,MEDICARE,93000,1,722.84,368.16,448.16,274.68,80.0,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0012,PT160,AETNA,80053,1,765.57,471.21,551.21,214.36,80.0,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0013,PT152,MEDICARE,99232,1,894.2,474.4,554.4,339.8,80.0,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0014,PT107,UHC,99232,1,201.16,0.0,0.0,0.0,0.0,201.16,0,NO_REMITTANCE,,Claim not found in any remittance; still open AR.
+CLM0015,PT115,UHC,71046,1,168.65,113.79,126.49,42.16,12.7,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0016,PT152,UHC,71046,1,802.04,547.58,601.53,200.51,53.95,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0017,PT109,CIGNA,99214,1,864.49,531.77,605.14,0.0,0.0,332.72,1,UNDERPAID,,Allowed $531.77 vs expected $605.14 (CIGNA contract ~70% of billed).
+CLM0018,PT118,MEDICARE,99213,1,213.17,101.33,132.17,108.56,3.28,0.0,1,UNDERPAID,2|45,Allowed $104.61 vs expected $132.17 (MEDICARE contract ~62% of billed).
+CLM0019,PT141,MEDICARE,99213,1,858.19,961.17,532.08,0.0,0.0,-102.98,1,OVERPAID,45,Payer paid $961.17 against $858.19 billed.
+CLM0020,PT125,CIGNA,99214,1,394.38,208.11,276.07,118.31,67.96,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0021,PT121,CIGNA,99213,1,196.33,107.26,137.43,89.07,0.0,0.0,1,UNDERPAID,45,Allowed $107.26 vs expected $137.43 (CIGNA contract ~70% of billed).
+CLM0022,PT155,MEDICARE,85025,1,81.42,46.1,50.48,30.94,4.38,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0023,PT107,UHC,99232,1,458.29,336.34,343.72,114.57,7.38,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0024,PT147,AETNA,80053,1,689.73,496.61,496.61,193.12,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0025,PT133,BCBS,93000,1,858.83,465.1,669.89,313.73,80.0,0.0,1,UNDERPAID,2|45,Allowed $545.10 vs expected $669.89 (BCBS contract ~78% of billed).
+CLM0026,PT116,AETNA,93000,1,644.81,401.4,464.26,180.55,62.86,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0027,PT114,MEDICARE,85025,1,336.92,208.89,208.89,128.03,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0028,PT131,BCBS,93000,1,227.93,166.27,177.79,50.14,11.52,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0029,PT128,MEDICARE,93000,1,863.47,504.99,535.35,328.12,30.36,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0030,PT130,BCBS,99213,1,343.7,268.09,268.09,75.61,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0031,PT107,AETNA,71046,1,761.1,523.53,547.99,213.11,24.46,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0032,PT160,UHC,71046,1,132.87,99.65,99.65,33.22,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0033,PT101,BCBS,99203,1,894.21,697.48,697.48,196.73,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0034,PT130,MEDICARE,93000,1,754.27,387.65,467.65,0.0,0.0,366.62,1,UNDERPAID,,Allowed $387.65 vs expected $467.65 (MEDICARE contract ~62% of billed).
+CLM0035,PT159,AETNA,99203,1,502.33,361.68,361.68,140.65,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0036,PT118,AETNA,85025,1,271.54,195.51,195.51,76.03,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0037,PT147,BCBS,93000,1,111.16,86.7,86.7,24.46,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0038,PT158,MEDICARE,99203,1,413.33,462.93,256.26,0.0,0.0,-49.6,1,OVERPAID,45,Payer paid $462.93 against $413.33 billed.
+CLM0039,PT149,BCBS,99203,1,571.19,891.06,445.53,125.66,0.0,-445.53,2,DUPLICATE_PAYMENT,18|45,Paid on 2 separate remits; total $891.06 vs billed $571.19.
+CLM0040,PT133,UHC,99232,1,633.16,452.16,474.87,158.29,22.71,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0041,PT132,AETNA,99232,1,708.7,432.12,510.26,198.44,78.14,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0042,PT112,MEDICARE,80053,1,569.16,272.88,352.88,216.28,80.0,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0043,PT160,MEDICARE,80053,1,796.29,442.28,493.7,302.59,51.42,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0044,PT104,CIGNA,85025,1,431.38,292.73,301.97,129.41,9.24,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0045,PT141,BCBS,93000,1,849.18,485.47,662.36,363.71,0.0,0.0,1,UNDERPAID,45,Allowed $485.47 vs expected $662.36 (BCBS contract ~78% of billed).
+CLM0046,PT110,CIGNA,85025,1,803.34,1006.24,562.34,241.0,59.22,-503.12,2,DUPLICATE_PAYMENT,18|2|45,"Paid on 2 separate remits; total $1,006.24 vs billed $803.34."
+CLM0047,PT101,AETNA,93000,1,666.61,440.18,479.96,186.65,39.78,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0048,PT104,MEDICARE,99214,1,308.18,191.07,191.07,117.11,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0049,PT117,AETNA,99213,1,130.61,94.04,94.04,36.57,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0050,PT143,CIGNA,80053,1,773.65,541.55,541.55,232.1,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0051,PT103,UHC,99203,1,135.15,101.36,101.36,0.0,0.0,33.79,1,POSTING_VARIANCE,,Unaccounted balance $33.79 after payments and adjustments.
+CLM0052,PT105,AETNA,85025,1,733.37,0.0,0.0,0.0,0.0,733.37,0,NO_REMITTANCE,,Claim not found in any remittance; still open AR.
+CLM0053,PT121,AETNA,71046,1,441.17,275.8,317.64,123.53,41.84,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0054,PT110,BCBS,80053,1,848.03,0.0,0.0,0.0,0.0,848.03,0,NO_REMITTANCE,,Claim not found in any remittance; still open AR.
+CLM0055,PT140,BCBS,80053,1,843.09,577.61,657.61,185.48,80.0,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0056,PT101,UHC,80053,1,351.48,0.0,0.0,0.0,0.0,351.48,0,NO_REMITTANCE,,Claim not found in any remittance; still open AR.
+CLM0057,PT135,AETNA,85025,1,675.79,756.88,486.57,0.0,0.0,-81.09,1,OVERPAID,45,Payer paid $756.88 against $675.79 billed.
+CLM0058,PT134,CIGNA,71046,1,611.47,403.46,428.03,183.44,24.57,0.0,1,MATCHED,2|45,Paid + adjustments + patient responsibility = billed.
+CLM0059,PT145,BCBS,99203,1,759.12,592.11,592.11,167.01,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
+CLM0060,PT147,AETNA,80053,1,119.41,85.98,85.98,33.43,0.0,0.0,1,MATCHED,45,Paid + adjustments + patient responsibility = billed.
