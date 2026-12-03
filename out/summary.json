@@ -1,0 +1,73 @@
+{
+  "total_claims": 60,
+  "flagged_claims": 18,
+  "total_billed": 31380.41,
+  "total_paid": 19739.95,
+  "collection_rate": 62.9,
+  "underpaid_value": 512.78,
+  "open_ar": 3846.33,
+  "by_status": {
+    "DUPLICATE_PAYMENT": {
+      "count": 2,
+      "billed": 1374.53,
+      "paid": 1897.3
+    },
+    "MATCHED": {
+      "count": 42,
+      "billed": 20340.82,
+      "paid": 13481.73
+    },
+    "NO_REMITTANCE": {
+      "count": 6,
+      "billed": 3846.33,
+      "paid": 0.0
+    },
+    "OVERPAID": {
+      "count": 3,
+      "billed": 1947.31,
+      "paid": 2180.98
+    },
+    "POSTING_VARIANCE": {
+      "count": 1,
+      "billed": 135.15,
+      "paid": 101.36
+    },
+    "UNDERPAID": {
+      "count": 6,
+      "billed": 3736.27,
+      "paid": 2078.58
+    }
+  },
+  "by_payer": {
+    "AETNA": {
+      "count": 13,
+      "billed": 7110.74,
+      "paid": 4534.94,
+      "flagged": 2
+    },
+    "BCBS": {
+      "count": 15,
+      "billed": 7861.33,
+      "paid": 5435.04,
+      "flagged": 4
+    },
+    "CIGNA": {
+      "count": 7,
+      "billed": 4075.04,
+      "paid": 3091.12,
+      "flagged": 3
+    },
+    "MEDICARE": {
+      "count": 15,
+      "billed": 8282.49,
+      "paid": 4794.12,
+      "flagged": 5
+    },
+    "UHC": {
+      "count": 10,
+      "billed": 4050.81,
+      "paid": 1884.73,
+      "flagged": 4
+    }
+  }
+}
