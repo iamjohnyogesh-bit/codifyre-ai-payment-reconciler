@@ -1,0 +1,2 @@
+# Runtime: standard library only.
+# Tests: python -m unittest (standard library).
